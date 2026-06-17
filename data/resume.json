@@ -1,0 +1,215 @@
+{
+  "leftPanels": {
+    "home": {
+      "component": "NeuralClonePanel",
+      "version": "V1.2.0",
+      "headerLabel": "Neural Engine Active",
+      "title": "Animesh.AI",
+      "status": "Operational",
+      "system": "CLONE_AGENT",
+      "datasource": "RESUME_V2",
+      "latency": "0.4s (STABLE)"
+    },
+    "experience": {
+      "component": "CareerMatrixPanel",
+      "version": "V2.1.0",
+      "headerLabel": "Career Matrix Active",
+      "title": "Experience Node",
+      "status": "Synchronized",
+      "system": "EXP_TRACKER",
+      "datasource": "PROFESSIONAL_DB",
+      "latency": "0.2s (FAST)"
+    },
+    "projects": {
+      "component": "ProjectPreviewPanel",
+      "systemLabel": "SYSTEM: READY",
+      "moduleLabel": "MODULE: STITCH_V2"
+    },
+    "contact": {
+      "component": "NetworkModulePanel",
+      "version": "V3.0.0",
+      "headerLabel": "Comm Link Active",
+      "title": "Network Gateway",
+      "status": "Listening...",
+      "system": "CONTACT_HUB",
+      "datasource": "INBOX",
+      "latency": "0.1s (ACTIVE)"
+    }
+  },
+  "profile": {
+    "name": "Animesh Bhardwaj",
+    "title": "Software Engineer & Creative Technologist",
+    "description": "A product-minded engineer bridging the gap between sophisticated design and robust architecture. Specializing in high-performance web systems and generative interfaces that prioritize the tactile experience. Driven by the philosophy of minimalism and the precision of editorial design."
+  },
+  "awards": [
+    {
+      "icon": "Award",
+      "title": "Silver Najm Award",
+      "description": "Recognized for outstanding technical contribution and performance optimization at Emirates Group."
+    },
+    {
+      "icon": "Award",
+      "title": "Product Innovator",
+      "description": "Awarded for designing and launching high-performance interactive prototype frameworks."
+    }
+  ],
+  "expertise": [
+    "React.js", "Next.js", "WebGL", "TypeScript", "Vanilla CSS", "Node.js", "UI/UX Design", "Performance Optimization", "Micro-Frontends"
+  ],
+  "education": {
+    "degree": "B.S. Computer Science",
+    "university": "University of Technology",
+    "year": "2019"
+  },
+  "languages": [
+    { "name": "English", "proficiency": "Native" },
+    { "name": "Hindi", "proficiency": "Fluent" }
+  ],
+  "philosophy": {
+    "quote": "Leadership isn't about control; it's about creating an environment where excellence becomes inevitable.",
+    "points": [
+      "Performance Driven",
+      "UI Collaboration",
+      "Strategic Leadership"
+    ]
+  },
+  "experience": [
+    {
+      "color": "6b38d4",
+      "category": "Executive",
+      "role": "Sr. Technical Lead",
+      "company": "Coforge (Emirates Team)",
+      "period": "2021 — PRESENT",
+      "responsibilities": [
+        "**Team Management & Strategy:** Leading a team of 8 developers on the Emirates digital ecosystem, specializing in high-performance React architectures and AEM integrations.",
+        "**Performance Optimization:** Achieved 40% improvement in FCP through strategic optimization of micro-frontend modules and asset orchestration."
+      ],
+      "tech": ["REACT.JS", "TYPESCRIPT", "MICRO-FRONTENDS", "AEM", "REDUX"]
+    },
+    {
+      "color": "cbc3d7",
+      "category": "Engineering",
+      "role": "Assistant Team Lead",
+      "company": "Hexabit",
+      "period": "2019 — 2021",
+      "responsibilities": [
+        "**Scalable Architecture:** Led the architectural redesign of multiple high-traffic SaaS products, securing 99.9% uptime and streamlining front-to-back integration paths.",
+        "**Mentorship & Security:** Directly mentored junior and mid-level engineers, instilling strict secure coding guidelines, automated linting, and unit testing requirements."
+      ],
+      "tech": ["NODE.JS", "ANGULAR", "AWS", "DOCKER", "REST APIS"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Emirates Digital",
+      "category": "FLIGHT INTERFACE",
+      "icon": "Plane",
+      "secondaryIcon": "Globe",
+      "roleTitle": "Lead Frontend Engineer",
+      "sectionHeader": "PROFESSIONAL HISTORY",
+      "description": "Architected and scaled the passenger booking flow and check-in portals for Emirates Digital. Leading a team of 8 engineers, we modernized a legacy codebase into a high-performance, modular system. Our primary goal was to ensure absolute reliability under extreme traffic spikes while drastically improving visual loading metrics globally.",
+      "responsibilities": [
+        "Led a team of 8 frontend developers in building highly modular React components integrated with Adobe Experience Manager (AEM).",
+        "Spearheaded the migration of monolithic landing pages to a micro-frontend architecture, decoupling critical checkout paths.",
+        "Introduced automated performance gating in the CI/CD pipeline, preventing regression in Largest Contentful Paint (LCP)."
+      ],
+      "challenges": [
+        {
+          "title": "Legacy Integration",
+          "description": "Connecting brand-new React micro-frontends with legacy booking systems required crafting a robust state-synchronization bridge."
+        },
+        {
+          "title": "Global Accessibility & SEO",
+          "description": "Supporting 30+ locales and strict WCAG AA compliance was achieved by building custom accessible UI design tokens."
+        }
+      ],
+      "tech": ["REACT.JS", "TYPESCRIPT", "MICRO-FRONTENDS", "AEM", "REDUX"]
+    },
+    {
+      "title": "Skill Constellation",
+      "category": "DATA VISUALIZATION",
+      "icon": "Network",
+      "secondaryIcon": "Sparkles",
+      "roleTitle": "Interactive Constellation Developer",
+      "sectionHeader": "GRAPHICS & VISION",
+      "description": "A dynamic, WebGL-based skill graph visualization mapped to represent semantic relations between frontend, backend, and cloud skills. Rather than a standard list, this tool allows potential clients and recruiters to explore my technical stack interactively, displaying node proximity based on real project experience.",
+      "responsibilities": [
+        "Authored custom vertex and fragment shaders in GLSL to animate thousands of nodes and linkages at 60fps.",
+        "Created a state-driven layout engine utilizing React Three Fiber and Zustand to handle real-time search queries and node expansions.",
+        "Engineered physics-based simulation algorithms to calculate node placement and drag responses dynamically."
+      ],
+      "challenges": [
+        {
+          "title": "Performance Bottlenecks",
+          "description": "Rendering 500+ interconnected nodes with text labels in 3D caused frame drops. Solved by implementing GPU-accelerated instanced mesh rendering and canvas-overlay text rendering."
+        },
+        {
+          "title": "Responsive Scale",
+          "description": "Ensuring the 3D space scaled correctly on mobile viewports was solved with dynamic orthographic camera adjustment based on screen aspect ratios."
+        }
+      ],
+      "tech": ["THREE.JS", "WEBGL", "GLSL SHADERS", "REACT THREE FIBER", "ZUSTAND"]
+    },
+    {
+      "title": "Kraken Color Corrector",
+      "category": "CREATIVE IMAGING",
+      "icon": "Sliders",
+      "secondaryIcon": "Eye",
+      "roleTitle": "GPU Shader Developer",
+      "sectionHeader": "CREATIVE PIPELINE",
+      "description": "A high-performance GPU-accelerated web color correction utility designed for designers and content creators. Designed to assist content creators with rapid preview editing, it allows users to import 4K image assets, apply custom LUTs (Look-Up Tables), and adjust fine grading parameters without any server-side processing.",
+      "responsibilities": [
+        "Designed and implemented fragment shaders for instant, GPU-driven calculations of contrast, saturation, exposure, and tone mapping.",
+        "Built a custom binary LUT parser in JavaScript that decodes .cube files directly inside Web Workers, keeping the UI completely thread-safe.",
+        "Created a canvas drawing pipeline that manages active textures and offscreen buffers for low-latency rendering."
+      ],
+      "challenges": [
+        {
+          "title": "Main-Thread Freezing",
+          "description": "Parsing large 3D LUT tables (up to 33x33x33 arrays) froze the user interface. Solved by offloading the entire parser to Web Workers and using Transferable Objects for zero-copy memory performance."
+        },
+        {
+          "title": "Color Accuracy",
+          "description": "Browser-specific color rendering profiles caused variations in final output image exports. Resolved by applying canvas color-space management parameters."
+        }
+      ],
+      "tech": ["WEBGL", "GLSL", "WEB WORKERS", "HTML5 CANVAS", "REACT"]
+    },
+    {
+      "title": "Ball Balance Game",
+      "category": "PHYSICS ENGINE",
+      "icon": "Gamepad2",
+      "secondaryIcon": "Activity",
+      "roleTitle": "Lead Game Engineer",
+      "sectionHeader": "GAME DEVELOPMENT",
+      "description": "A custom 2D physics engine sandbox and game built from scratch using HTML5 Canvas. Designed to demonstrate rigid-body collision dynamics, gravity vector manipulation, and responsive mobile sensory integration in pure JavaScript.",
+      "responsibilities": [
+        "Programmed a custom mathematical vector library and impulse-based collision response solver for elastic and inelastic body dynamics.",
+        "Implemented mobile device sensor tracking utilizing the DeviceOrientation API to dynamically adjust gravity vectors based on real-world device tilt.",
+        "Designed interactive game loops, audio nodes using Web Audio API, and progressive level-design frameworks."
+      ],
+      "challenges": [
+        {
+          "title": "Tunneling Effect",
+          "description": "High-velocity particles passed straight through boundaries due to discrete collision detection. Solved by implementing continuous collision detection (Swept AABB) algorithms."
+        },
+        {
+          "title": "Frame Rate Stability",
+          "description": "Varied device display refresh rates (60Hz to 120Hz) caused inconsistent game speeds. Resolved by implementing delta-time delta scaling across all physics updates."
+        }
+      ],
+      "tech": ["HTML5 CANVAS", "JAVASCRIPT", "PHYSICS ENGINE", "WEB AUDIO API"]
+    }
+  ],
+  "contact": {
+    "title": "Let's Collaborate.",
+    "description": "Whether you have a project idea, want to talk performance optimization, or just want to connect, feel free to reach out.",
+    "social": [
+      { "name": "LinkedIn", "url": "https://linkedin.com" },
+      { "name": "GitHub", "url": "https://github.com" },
+      { "name": "Twitter", "url": "https://twitter.com" },
+      { "name": "Email", "url": "mailto:contact@animesh.me" }
+    ],
+    "footer": "© 2026 Animesh Bhardwaj. Built with Tactile Minimalism."
+  }
+}
