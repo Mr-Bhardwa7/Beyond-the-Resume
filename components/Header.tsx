@@ -4,14 +4,15 @@ import Link from 'next/link';
 interface HeaderProps {
   activeHeaderTab: "home" | "experience" | "projects" | "contact";
   handleTabClick: (tab: "home" | "resume" | "experience" | "projects" | "contact") => void;
+  transparentLeft?: boolean;
 }
 
-export default function Header({ activeHeaderTab, handleTabClick }: HeaderProps) {
+export default function Header({ activeHeaderTab, handleTabClick, transparentLeft }: HeaderProps) {
   return (
     <header className="fixed top-0 left-0 right-0 h-20 z-50 flex items-center justify-between px-6 md:px-12 shrink-0 select-none border-b border-[#e7e5e4]/10 lg:border-b-0">
       {/* Split Background elements */}
       <div className="absolute inset-0 flex pointer-events-none -z-10">
-        <div className="w-full lg:w-[40%] bg-[#fff8f5]/90 backdrop-blur-md lg:bg-[#09080a] lg:backdrop-blur-none border-b border-[#e7e5e4] lg:border-b-0 lg:border-r lg:border-white/5" />
+        <div className={`w-full lg:w-[40%] bg-[#fff8f5]/90 backdrop-blur-md lg:backdrop-blur-none border-b border-[#e7e5e4] lg:border-b-0 lg:border-r lg:border-white/5 ${transparentLeft ? 'lg:bg-transparent lg:border-r-0' : 'lg:bg-[#09080a]'}`} />
         <div className="hidden lg:block lg:w-[60%] bg-[#fff8f5]/90 backdrop-blur-md border-b border-[#e7e5e4]" />
       </div>
 
@@ -19,7 +20,7 @@ export default function Header({ activeHeaderTab, handleTabClick }: HeaderProps)
         <div className="flex items-center">
           <div
             onClick={() => handleTabClick("home")}
-            className="font-bricolage font-extrabold text-xl text-[#1e1b19] lg:text-white tracking-tight cursor-pointer hover:opacity-80 transition-opacity"
+            className={`font-bricolage font-extrabold text-xl text-[#1e1b19] lg:text-white tracking-tight cursor-pointer hover:opacity-80 transition-opacity ${transparentLeft ? 'lg:opacity-0 lg:pointer-events-none' : ''}`}
           >
             Animesh Bhardwaj
           </div>

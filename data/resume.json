@@ -54,7 +54,15 @@
     }
   ],
   "expertise": [
-    "React.js", "Next.js", "WebGL", "TypeScript", "Vanilla CSS", "Node.js", "UI/UX Design", "Performance Optimization", "Micro-Frontends"
+    "React.js",
+    "Next.js",
+    "WebGL",
+    "TypeScript",
+    "Vanilla CSS",
+    "Node.js",
+    "UI/UX Design",
+    "Performance Optimization",
+    "Micro-Frontends"
   ],
   "education": {
     "degree": "B.S. Computer Science",
@@ -62,8 +70,14 @@
     "year": "2019"
   },
   "languages": [
-    { "name": "English", "proficiency": "Native" },
-    { "name": "Hindi", "proficiency": "Fluent" }
+    {
+      "name": "English",
+      "proficiency": "Native"
+    },
+    {
+      "name": "Hindi",
+      "proficiency": "Fluent"
+    }
   ],
   "philosophy": {
     "quote": "Leadership isn't about control; it's about creating an environment where excellence becomes inevitable.",
@@ -84,7 +98,13 @@
         "**Team Management & Strategy:** Leading a team of 8 developers on the Emirates digital ecosystem, specializing in high-performance React architectures and AEM integrations.",
         "**Performance Optimization:** Achieved 40% improvement in FCP through strategic optimization of micro-frontend modules and asset orchestration."
       ],
-      "tech": ["REACT.JS", "TYPESCRIPT", "MICRO-FRONTENDS", "AEM", "REDUX"]
+      "tech": [
+        "REACT.JS",
+        "TYPESCRIPT",
+        "MICRO-FRONTENDS",
+        "AEM",
+        "REDUX"
+      ]
     },
     {
       "color": "cbc3d7",
@@ -96,12 +116,18 @@
         "**Scalable Architecture:** Led the architectural redesign of multiple high-traffic SaaS products, securing 99.9% uptime and streamlining front-to-back integration paths.",
         "**Mentorship & Security:** Directly mentored junior and mid-level engineers, instilling strict secure coding guidelines, automated linting, and unit testing requirements."
       ],
-      "tech": ["NODE.JS", "ANGULAR", "AWS", "DOCKER", "REST APIS"]
+      "tech": [
+        "NODE.JS",
+        "ANGULAR",
+        "AWS",
+        "DOCKER",
+        "REST APIS"
+      ]
     }
   ],
   "projects": [
     {
-      "title": "Emirates Digital",
+      "title": "Emirates Airline",
       "category": "FLIGHT INTERFACE",
       "icon": "Plane",
       "secondaryIcon": "Globe",
@@ -123,14 +149,21 @@
           "description": "Supporting 30+ locales and strict WCAG AA compliance was achieved by building custom accessible UI design tokens."
         }
       ],
-      "tech": ["REACT.JS", "TYPESCRIPT", "MICRO-FRONTENDS", "AEM", "REDUX"]
+      "tech": [
+        "REACT.JS",
+        "TYPESCRIPT",
+        "MICRO-FRONTENDS",
+        "AEM",
+        "REDUX"
+      ],
+      "videoUrl": "https://youtube.com/shorts/O1wWcGd93So"
     },
     {
-      "title": "Skill Constellation",
-      "category": "DATA VISUALIZATION",
+      "title": "The Coach Platform",
+      "category": "BUSINESS & PRODUCTIVITY",
       "icon": "Network",
       "secondaryIcon": "Sparkles",
-      "roleTitle": "Interactive Constellation Developer",
+      "roleTitle": "Fullstack Developer",
       "sectionHeader": "GRAPHICS & VISION",
       "description": "A dynamic, WebGL-based skill graph visualization mapped to represent semantic relations between frontend, backend, and cloud skills. Rather than a standard list, this tool allows potential clients and recruiters to explore my technical stack interactively, displaying node proximity based on real project experience.",
       "responsibilities": [
@@ -148,7 +181,14 @@
           "description": "Ensuring the 3D space scaled correctly on mobile viewports was solved with dynamic orthographic camera adjustment based on screen aspect ratios."
         }
       ],
-      "tech": ["THREE.JS", "WEBGL", "GLSL SHADERS", "REACT THREE FIBER", "ZUSTAND"]
+      "tech": [
+        "THREE.JS",
+        "WEBGL",
+        "GLSL SHADERS",
+        "REACT THREE FIBER",
+        "ZUSTAND"
+      ],
+      "videoUrl": "https://youtube.com/shorts/UPsYZGI2hUI"
     },
     {
       "title": "Kraken Color Corrector",
@@ -173,7 +213,14 @@
           "description": "Browser-specific color rendering profiles caused variations in final output image exports. Resolved by applying canvas color-space management parameters."
         }
       ],
-      "tech": ["WEBGL", "GLSL", "WEB WORKERS", "HTML5 CANVAS", "REACT"]
+      "tech": [
+        "WEBGL",
+        "GLSL",
+        "WEB WORKERS",
+        "HTML5 CANVAS",
+        "REACT"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=flAz88b9Znk"
     },
     {
       "title": "Ball Balance Game",
@@ -198,17 +245,34 @@
           "description": "Varied device display refresh rates (60Hz to 120Hz) caused inconsistent game speeds. Resolved by implementing delta-time delta scaling across all physics updates."
         }
       ],
-      "tech": ["HTML5 CANVAS", "JAVASCRIPT", "PHYSICS ENGINE", "WEB AUDIO API"]
+      "tech": [
+        "HTML5 CANVAS",
+        "JAVASCRIPT",
+        "PHYSICS ENGINE",
+        "WEB AUDIO API"
+      ]
     }
   ],
   "contact": {
     "title": "Let's Collaborate.",
     "description": "Whether you have a project idea, want to talk performance optimization, or just want to connect, feel free to reach out.",
     "social": [
-      { "name": "LinkedIn", "url": "https://linkedin.com" },
-      { "name": "GitHub", "url": "https://github.com" },
-      { "name": "Twitter", "url": "https://twitter.com" },
-      { "name": "Email", "url": "mailto:contact@animesh.me" }
+      {
+        "name": "LinkedIn",
+        "url": "https://linkedin.com"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com"
+      },
+      {
+        "name": "Twitter",
+        "url": "https://twitter.com"
+      },
+      {
+        "name": "Email",
+        "url": "mailto:contact@animesh.me"
+      }
     ],
     "footer": "© 2026 Animesh Bhardwaj. Built with Tactile Minimalism."
   }
